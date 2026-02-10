@@ -1,0 +1,5 @@
+streamlit
+requests
+pyshp
+pandas
+urllib3
